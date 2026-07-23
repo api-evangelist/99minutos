@@ -1,0 +1,20 @@
+generated: '2026-07-17'
+method: searched
+source: https://security.99minutos.com/
+standards:
+  - id: oauth2
+    conforms: true
+    evidence: API authenticates via OAuth2 client-credentials at /api/v3/oauth/token (bearer tokens).
+  - id: oidc
+    conforms: false
+  - id: iso-27001
+    conforms: true
+    evidence: ISO/IEC 27001 certification published on the 99minutos trust center (security.99minutos.com).
+  - id: rfc9457-problem-details
+    conforms: false
+  - id: webhooks
+    conforms: true
+    evidence: Documented real-time webhook notification system (/api/v3/webhooks).
+compliance_program:
+  url: https://security.99minutos.com/
+  certifications: [ISO 27001]

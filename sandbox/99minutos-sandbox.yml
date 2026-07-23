@@ -1,0 +1,22 @@
+generated: '2026-07-17'
+method: searched
+source: https://developers.99minutos.com/recipes/autenticarse-login
+description: >-
+  99minutos publishes a separate sandbox environment for testing orders, shipments,
+  rate calculation and webhooks before going to production.
+environments:
+  - name: sandbox
+    base_url: https://sandbox.99minutos.com
+    token_url: https://sandbox.99minutos.com/api/v3/oauth/token
+  - name: production
+    base_url: https://api.99minutos.com
+    token_url: https://api.99minutos.com/api/v3/oauth/token
+test_credentials:
+  # Published verbatim in the "Autenticarse (Login)" recipe example. These are
+  # documentation example values, not live secrets.
+  note: Example client credentials shown in the authentication recipe.
+  client_id: 839c4f23-5cd2-4230-847d-adf4cc0e15ad
+  client_secret: AAF6FMHmPtzSc6qM1TaWItD0BV
+token:
+  type: bearer
+  lifetime_minutes: 60

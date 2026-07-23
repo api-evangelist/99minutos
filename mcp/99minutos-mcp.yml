@@ -1,0 +1,71 @@
+generated: '2026-07-17'
+method: derived
+status: candidate
+source: https://developers.99minutos.com/llms.txt
+description: >-
+  Candidate MCP tool surface derived from the publicly documented 99minutos REST API v3
+  operations. 99minutos does not publish an official hosted MCP server; these tools map
+  one-to-one to real documented endpoints and would run against api.99minutos.com after an
+  OAuth2 client-credentials token exchange.
+server:
+  name: 99minutos
+  transport: http
+  url: null  # no official hosted MCP server published
+auth:
+  type: oauth2-client-credentials
+  token_url: https://api.99minutos.com/api/v3/oauth/token
+tools:
+  - name: get_access_token
+    description: Request an OAuth2 access token with client credentials.
+    source_operation: POST /api/v3/oauth/token
+  - name: create_order
+    description: Create orders.
+    source_operation: POST /api/v3/orders
+  - name: list_orders
+    description: Get the list of active orders.
+    source_operation: GET /api/v3/orders
+  - name: get_order
+    description: Return an order given an encoded order id.
+    source_operation: GET /api/v3/orders/{id}
+  - name: confirm_order
+    description: Confirm an order (set draft to false).
+    source_operation: POST /api/v3/orders/{orderid}/confirm
+  - name: create_multibox_order
+    description: Create a multibox order grouping multiple parcels under a master order.
+    source_operation: POST /api/v3/orders/multibox
+  - name: get_shipment
+    description: Return a shipment given a trackingId or internalKey.
+    source_operation: GET /api/v3/shipments/{id}
+  - name: update_shipment_destination
+    description: Update the destination address of a shipment.
+    source_operation: PATCH /api/v3/shipments/{id}
+  - name: cancel_shipment
+    description: Cancel an order by trackingId or internalKey.
+    source_operation: DELETE /api/v3/shipments/{id}
+  - name: track_shipment
+    description: Track a shipment by identifier with related events.
+    source_operation: GET /api/v3/shipments/tracking
+  - name: track_shipments_batch
+    description: Batch tracking for multiple identifiers.
+    source_operation: GET /api/v3/shipments/tracking/batch
+  - name: calculate_shipping_rates
+    description: Estimate shipping cost and validate coverage.
+    source_operation: POST /api/v3/shipping/rates
+  - name: get_zipcodes_by_country
+    description: Return paginated list of postal codes by country.
+    source_operation: GET /api/v3/coverage/zipcodes/{country}
+  - name: create_location
+    description: Exchange an address for a reusable location id.
+    source_operation: POST /api/v3/locations
+  - name: get_label_pdf
+    description: Return PDF guides for the given shipment identifiers.
+    source_operation: POST /api/v3/documents/guides
+  - name: get_label_zpl
+    description: Return ZPL labels for the given identifiers.
+    source_operation: POST /api/v3/documents/zpl
+  - name: create_webhook
+    description: Submit a new webhook configuration.
+    source_operation: POST /api/v3/webhooks
+  - name: list_webhooks
+    description: Get webhook configurations.
+    source_operation: GET /api/v3/webhooks

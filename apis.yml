@@ -1,8 +1,29 @@
 aid: 99minutos
+accessModel:
+  pricing: unknown
+  onboarding: self-serve
+  trial: false
+  try_now: false
+  public: false
+  label: Self-serve signup
+  confidence: medium
+  source:
+  - authentication
+  generated: '2026-07-22'
+  method: derived
+image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/99minutos.png
 name: 99minutos
-description: '99minutos is a company surfaced as a portfolio company of prosus-ventures and added to the
-  API Evangelist network as a stub for enrichment. Sector: logistics. This profile is a lead awaiting
-  the enrichment pipeline.'
+description: >-
+  99minutos is a Latin American last-mile logistics and delivery company founded in 2014 and
+  headquartered in Mexico City, operating across Mexico, Chile, Colombia and Peru. It provides
+  same-day, next-day and national parcel delivery, dedicated logistics, freight, returns and
+  fulfillment services for ecommerce merchants, plus its Punto99 pickup-point network and
+  cash-on-delivery. Developers integrate through the 99minutos REST API v3 (OAuth2
+  client-credentials) to create and confirm orders, calculate shipping rates and validate
+  coverage, generate PDF and ZPL shipping labels, track shipments and receive real-time status
+  updates via webhooks, along with prebuilt ecommerce plugins for Shopify, WooCommerce, Magento,
+  PrestaShop, BigCommerce, Tienda Nube, JumpSeller, Mercado Libre Flex and TikTok Shop. Backed by
+  Prosus Ventures. This profile was enriched from 99minutos' public developer portal.
 url: https://raw.githubusercontent.com/api-evangelist/99minutos/refs/heads/main/apis.yml
 x-type: company
 x-source: vc-portfolio
@@ -16,7 +37,32 @@ modified: '2026-07-17'
 tags:
 - Company
 - Logistics
-apis: []
+- Shipping
+- Last-Mile Delivery
+- Ecommerce
+- Fulfillment
+- Package Tracking
+- Latin America
+- Parcel Delivery
+- Webhooks
+apis:
+- name: 99minutos API v3
+  description: >-
+    REST API v3 for ecommerce logistics — orders, shipments, tracking, shipping-rate and
+    coverage calculation, PDF/ZPL label generation, location resolution and webhook subscriptions.
+  humanURL: https://developers.99minutos.com/reference
+  baseURL: https://api.99minutos.com/api/v3
+  tags:
+  - Logistics
+  - Shipping
+  - Tracking
+  properties:
+  - type: APIReference
+    url: https://developers.99minutos.com/reference
+  - type: Authentication
+    url: authentication/99minutos-authentication.yml
+  - type: Webhooks
+    url: asyncapi/99minutos-webhooks.yml
 maintainers:
 - FN: Kin Lane
   email: kin@apievangelist.com
@@ -25,3 +71,54 @@ maintainers:
 common:
 - type: Website
   url: https://99minutos.com
+- type: DeveloperPortal
+  url: https://developers.99minutos.com
+- type: Documentation
+  url: https://developers.99minutos.com/docs/tipo-de-envios
+- type: APIReference
+  url: https://developers.99minutos.com/reference
+- type: GettingStarted
+  url: https://developers.99minutos.com/recipes/autenticarse-login
+- type: Authentication
+  url: authentication/99minutos-authentication.yml
+- type: Webhooks
+  url: asyncapi/99minutos-webhooks.yml
+- type: RateLimits
+  url: rate-limits/99minutos-rate-limits.yml
+- type: Sandbox
+  url: sandbox/99minutos-sandbox.yml
+- type: Conventions
+  url: conventions/99minutos-conventions.yml
+- type: MCPServer
+  url: mcp/99minutos-mcp.yml
+- type: LLMsTxt
+  url: llms/99minutos-llms.txt
+- type: Lifecycle
+  url: lifecycle/99minutos-lifecycle.yml
+- type: ChangeLog
+  url: https://developers.99minutos.com/release-notes
+- type: Conformance
+  url: conformance/99minutos-conformance.yml
+- type: Compliance
+  url: https://security.99minutos.com/
+- type: TrustCenter
+  url: security/99minutos-trust-center.yml
+- type: DomainSecurity
+  url: security/99minutos-domain-security.yml
+- type: Packages
+  url: packages/99minutos-packages.yml
+- type: Support
+  url: https://99minutos.com/preguntas-frecuentes
+- type: Blog
+  url: https://99minutos.com/blog
+- type: Login
+  url: https://auth.99minutos.com/
+- type: TermsOfService
+  url: https://99minutos.com/terminos-y-condiciones
+- type: PrivacyPolicy
+  url: https://99minutos.com/politicas-de-privacidad
+x-enrichment:
+  date: '2026-07-19'
+  status: backfilled
+  pass: local-v1
+  note: backfilled from .gitignore signal + verified work evidence

@@ -1,0 +1,18 @@
+generated: '2026-07-17'
+method: searched
+source: https://developers.99minutos.com/reference
+versioning:
+  scheme: uri-path
+  current: v3
+  docs: https://developers.99minutos.com/reference
+changelog:
+  url: https://developers.99minutos.com/release-notes
+deprecation:
+  policy_url: null
+  sunset_header: null
+sla:
+  url: null
+status_page: null
+notes: >-
+  99minutos publishes a Release Notes page and versions its API in the URI path (/api/v3).
+  No public status page, formal deprecation policy, or SLA document was found at enrichment time.

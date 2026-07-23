@@ -1,0 +1,27 @@
+generated: '2026-07-17'
+method: searched
+source: https://registry.npmjs.org
+description: >-
+  99minutos does not publish an official first-party API client SDK on the public
+  registries. A first-party npm organization (@x99minutos) publishes internal UI/design
+  libraries, and several community-authored wrappers of the v3 API exist. None are
+  marked official.
+packages:
+  - language: javascript
+    registry: npm
+    name: apiv3_99min
+    url: https://www.npmjs.com/package/apiv3_99min
+    official: false
+    note: Community wrapper of the 99minutos v3 API.
+  - language: javascript
+    registry: npm
+    name: minutos99
+    url: https://www.npmjs.com/package/minutos99
+    official: false
+    note: Community package referencing 99minutos.
+  - language: javascript
+    registry: npm
+    name: "@x99minutos/agave-material"
+    url: https://www.npmjs.com/package/@x99minutos/agave-material
+    official: true
+    note: First-party UI/design-system library (not an API client SDK).
